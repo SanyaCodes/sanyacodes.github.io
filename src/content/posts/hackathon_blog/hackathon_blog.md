@@ -1,6 +1,6 @@
 ---
 title: "From Data to Style Insights"
-published: 2022-08-11
+published: 2025-08-11
 description: How we built a Fashion Trend Prediction Model and won the 2nd place @ National Myntra Hackathon.
 # image: ./netflix_image.png
 tags: [Machine Learning, Prediction, Hackathon]

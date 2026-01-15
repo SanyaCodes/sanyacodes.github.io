@@ -1,6 +1,6 @@
 ---
 title: Model Context Protocol
-published: 2026-01-08
+published: 2026-01-01
 description: How MCP standardizes safe, structured access between AI models and external tools.
 tags: [Artificial Intelligence, MCP]
 category: Artificial Intelligence

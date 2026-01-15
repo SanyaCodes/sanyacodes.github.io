@@ -1,6 +1,6 @@
 ---
 title: "A Practical Walkthrough of A/B Test"
-published: 2022-06-09
+published: 2025-06-09
 description: A walk through of end to end A/B test using a real mobile game dataset.
 
 tags: [Product Analytics, AB Testing, Real Dataset]
