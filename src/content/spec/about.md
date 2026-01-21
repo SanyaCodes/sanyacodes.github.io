@@ -1,6 +1,6 @@
 # About
 
-Sanya Chetwani is a Senior Data Scientist based in Mountain View, CA, building production ML systems for data-driven platforms with expertise in ML and LLM frameworks.
+I am a Senior Data Scientist based in Mountain View, CA, building data driven products that make an imapct!
 
 ## Experience
 

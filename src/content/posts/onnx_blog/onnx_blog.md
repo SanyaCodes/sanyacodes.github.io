@@ -1,6 +1,6 @@
 ---
 title: "Making models smaller, faster and still smart"
-published: 2026-02-01
+published: 2026-01-08
 description: How ONNX quantization shrinks models, speeds inference keeping accuracy in production.
 tags: [ONNX, Quantization, Optimization, Deployment]
 category: Machine Learning
