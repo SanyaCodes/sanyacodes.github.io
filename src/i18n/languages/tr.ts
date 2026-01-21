@@ -5,6 +5,7 @@ export const tr: Translation = {
 	[Key.home]: "Anasayfa",
 	[Key.about]: "Hakkında",
 	[Key.archive]: "Arşiv",
+	[Key.life]: "Life",
 	[Key.search]: "Ara",
 
 	[Key.tags]: "Taglar",

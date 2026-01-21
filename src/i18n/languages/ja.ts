@@ -5,6 +5,7 @@ export const ja: Translation = {
 	[Key.home]: "Home",
 	[Key.about]: "About",
 	[Key.archive]: "Archive",
+	[Key.life]: "Life",
 	[Key.search]: "検索",
 
 	[Key.tags]: "タグ",

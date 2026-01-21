@@ -1,0 +1,93 @@
+---
+import MainGridLayout from "../layouts/MainGridLayout.astro";
+import I18nKey from "../i18n/i18nKey";
+import { i18n } from "../i18n/translation";
+import runningImg from "../assets/images/running.png";
+import beachImg from "../assets/images/beach.png";
+import drawingImg from "../assets/images/drawing.png";
+import travelImg from "../assets/images/travel.png";
+
+
+const placeholderSvg = (color: string) =>
+	`data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='900'><rect width='100%25' height='100%25' fill='${color}'/></svg>`;
+
+const lifeMoments = [
+	{
+		title: "Travel Diaries",
+		description:
+			"Exploring national parks is my favorite way to travel. Every trail teaches me something new about perspective.",
+		image: travelImg.src,
+		frameColor: "#acd4eaff",
+	},
+	{
+		title: "Coastal Escape",
+		description:
+			"Quiet afternoons by the water. Space to think, breathe, and come back energized.",
+		image: beachImg.src,
+		frameColor: "#d9c5b2",
+	},
+	{
+		title: "Drawing since day 1",
+		description:
+			"I started drawing before I knew what I wanted to be. From childhood doodles to travel watercolors.",
+		image: drawingImg.src,
+		frameColor: "#c9cfd9",
+	},
+	{
+		title: "Golden Gate Miles",
+		description:
+			"Weekend miles, city views, and a marathon medal. Running keeps me consistent outside of work.",
+		image: runningImg.src,
+		frameColor: "#c7d7c5",
+	}
+];
+---
+
+<MainGridLayout title={i18n(I18nKey.life)} description="Personal life moments and photographs">
+	<div class="card-base px-6 py-8 md:px-10 md:py-12">
+		<div class="flex flex-col gap-10">
+			<header class="flex flex-col gap-3">
+				<p class="text-xs uppercase tracking-[0.35em] text-50">Life & Photos</p>
+				<h1 class="text-3xl md:text-4xl font-semibold text-90">{i18n(I18nKey.life)}</h1>
+				<p class="text-75 max-w-2xl">
+					A Small windows into the world that inspires me. Nature, movement, and art - the spaces where I recharge and find perspective.
+				</p>
+			</header>
+
+			<div class="flex flex-col gap-8">
+				{lifeMoments.map((moment, index) => (
+					<div
+						class:list={[
+							"card-base p-4 md:p-6 flex flex-col md:items-center gap-6",
+							{
+								"md:flex-row": index % 2 === 0,
+								"md:flex-row-reverse": index % 2 !== 0,
+							},
+						]}
+					>
+						<div class="w-full md:w-1/2">
+							<div
+								class="p-3 rounded-[calc(var(--radius-large)_+_0.5rem)]"
+								style={`background-color: ${moment.frameColor};`}
+							>
+								<img
+									src={moment.image}
+									alt={moment.title}
+									class="w-full aspect-square object-cover rounded-[var(--radius-large)]"
+									loading="lazy"
+								/>
+							</div>
+						</div>
+						<div class="w-full md:w-1/2">
+							<p class="text-xs uppercase tracking-[0.3em] text-50">Moment</p>
+							<h2 class="text-2xl md:text-3xl font-semibold mt-2 text-90">
+								{moment.title}
+							</h2>
+							<p class="text-75 mt-3 leading-relaxed">{moment.description}</p>
+						</div>
+					</div>
+				))}
+			</div>
+		</div>
+	</div>
+</MainGridLayout>
